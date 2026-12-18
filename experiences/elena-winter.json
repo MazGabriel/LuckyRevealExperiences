@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "type": "perfume",
+    "title": "Create your scent",
+    "subtitle": "",
+    "revealTitle": "Create your scent",
+    "revealDescription": "Vamos a crear tu propio perfume. Una fragancia única, elegida por vos."
+  },
+  {
+    "id": 2,
+    "type": "dinner",
+    "title": "A special dinner",
+    "subtitle": "",
+    "revealTitle": "A special dinner",
+    "revealDescription": "Una cena especial para disfrutar juntos."
+  },
+  {
+    "id": 3,
+    "type": "adventure",
+    "title": "A new adventure",
+    "subtitle": "",
+    "revealTitle": "A new adventure",
+    "revealDescription": "Una experiencia diferente para descubrir juntos."
+  },
+  {
+    "id": 4,
+    "type": "travel",
+    "title": "A little escape",
+    "subtitle": "",
+    "revealTitle": "A little escape",
+    "revealDescription": "Una escapada de dos. El destino lo descubriremos juntos."
+  },
+  {
+    "id": 5,
+    "type": "relax",
+    "title": "Time to relax",
+    "subtitle": "",
+    "revealTitle": "Time to relax",
+    "revealDescription": "Un momento para desconectar, relajarnos y disfrutar."
+  },
+  {
+    "id": 6,
+    "type": "mystery",
+    "title": "A little surprise",
+    "subtitle": "",
+    "revealTitle": "A little surprise",
+    "revealDescription": "Una sorpresa especial que todavía no vamos a revelar."
+  }
+]
