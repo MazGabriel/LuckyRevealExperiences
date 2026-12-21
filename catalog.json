@@ -14,7 +14,8 @@
     },
     {
       "id": "nueva3",
-      "file": "experiences/nueva3.json"
+      "file": "experiences/nueva3.json",
+      "archived": true
     }
   ]
 }
