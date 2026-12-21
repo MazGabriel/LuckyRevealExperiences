@@ -7,6 +7,10 @@
     {
       "id": "nueva",
       "file": "experiences/nueva.json"
+    },
+    {
+      "id": "nueva2",
+      "file": "experiences/nueva2.json"
     }
   ]
 }
