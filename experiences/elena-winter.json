@@ -46,5 +46,13 @@
     "subtitle": "",
     "revealTitle": "A little surprise",
     "revealDescription": "1 Una sorpresa especial que todavía no vamos a revelar.\n"
+  },
+  {
+    "id": 7,
+    "type": "mystery",
+    "title": "Nueva sorpresa",
+    "subtitle": "",
+    "revealTitle": "¡Sorpresa!",
+    "revealDescription": ""
   }
 ]
