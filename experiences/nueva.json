@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "type": "mystery",
+    "title": "Una sorpresa 1",
+    "subtitle": "",
+    "revealTitle": "¡Sorpresa!",
+    "revealDescription": "Escribí acá lo que querés revelar."
+  },
+  {
+    "id": 2,
+    "type": "mystery",
+    "title": "Nueva sorpresa",
+    "subtitle": "",
+    "revealTitle": "¡Sorpresa!",
+    "revealDescription": ""
+  }
+]
