@@ -46,21 +46,5 @@
     "subtitle": "",
     "revealTitle": "Sorpreson",
     "revealDescription": "1 Una sorpresa especial que todavía no vamos a revelar.\n"
-  },
-  {
-    "id": 7,
-    "type": "mystery",
-    "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": ""
-  },
-  {
-    "id": 8,
-    "type": "mystery",
-    "title": "Nueva sorpresa 8",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": ""
   }
 ]
