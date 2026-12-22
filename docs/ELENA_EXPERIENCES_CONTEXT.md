@@ -50,9 +50,9 @@ La lista es provisional y no implica que todos los regalos estén comprados o re
 
 1. **Crea tu propio perfume** — tarjeta definida. Elena realiza la experiencia; el usuario puede acompañarla si el proveedor lo permite. Lugar previsto: **SUMA** (pendiente de respuesta). Fecha: **a definir entre ambos**. Duración orientativa: **aproximadamente una hora**, pendiente de confirmar. Incluye: **taller guiado para crear tu propio perfume**. No añadir descripción independiente en la tarjeta. «Esto empieza a oler bien» queda como frase alternativa/conceptual. Pendiente operativo: respuesta de SUMA, precio, disponibilidad y confirmar acompañante.
 2. **Fin de semana de esquí** — tarjeta definida. Fecha: **a definir entre nosotros** (probablemente febrero, sin fijar todavía). Destino: **Sierra Nevada, Granada**. Duración: **1 o 2 noches**, por decidir. Incluye: **escapada para esquiar y disfrutar de la nieve**. No añadir un campo de alojamiento a la tarjeta: no es un dato universal y se decidirá en la logística. Pendiente de organización: alojamiento (Granada o Sierra Nevada), transporte/subida, uno o dos días de esquí, forfait, equipo y presupuesto.
-3. **Noche de hotel sorpresa** — una noche especial para salir de la rutina. Hotel, fecha y extras por decidir.
-4. **Vuelo en globo** — experiencia para dos, ubicación/proveedor/fecha pendientes y sujeta a meteorología.
-5. **Cabaña o glamping** — una noche de desconexión total, sin agenda ni actividades obligatorias. Hay que diferenciarla de la noche de hotel o decidir si una de las dos se elimina.
+3. **Noche bajo las estrellas** — experiencia nocturna centrada en disfrutar del cielo estrellado. La imagen `star_night.webp` es candidata; falta definir formato, lugar, fecha y qué incluye. No asumir todavía que implica dormir al aire libre, en burbuja u otro alojamiento.
+4. **Escapada al bosque / cabaña** — una noche de desconexión en la naturaleza, sin agenda ni actividades obligatorias. La imagen `forest.webp` es candidata; falta definir alojamiento, ubicación, fecha y qué incluye.
+5. **Vuelo en globo** — experiencia para dos, ubicación/proveedor/fecha pendientes y sujeta a meteorología.
 6. **Pintura y algo rico** — pintar nuestros propios cuadros mientras disfrutamos de algo rico. Formato, lugar y materiales por definir.
 
 ### Decisiones y descartes
@@ -60,7 +60,8 @@ La lista es provisional y no implica que todos los regalos estén comprados o re
 - Pintura + algo rico: alternativa elegida en lugar de cerámica.
 - Joyería, cocina, sesión de fotos, conducción deportiva, baile y espectáculo: ideas comentadas pero no elegidas. No agregarlas al JSON como regalos sin decisión explícita.
 - No convertir ideas en reservas o compras confirmadas si todavía no lo están.
-- Evitar que hotel y cabaña sean dos tarjetas que prometen esencialmente lo mismo.
+- **Hotel sorpresa queda descartado/eliminado de la selección**; no volver a incorporarlo como experiencia independiente.
+- Mantener diferenciadas la experiencia de noche bajo las estrellas (`star_night.webp`) y la escapada al bosque/cabaña (`forest.webp`): son dos propuestas distintas, todavía pendientes de concretar.
 
 ## 4. Imágenes disponibles
 
@@ -118,7 +119,8 @@ No cambiar los nombres de campos ni los tipos existentes sin revisar el contrato
 
 Pendientes que debe resolver este chat antes de dar el contenido por final:
 - Perfume: confirmar respuesta, precio y disponibilidad de SUMA; confirmar acompañante y duración exacta. La definición de contenido de la tarjeta está lista.
-- Hotel vs cabaña: definir diferencias reales o quitar una de las dos.
+- Noche bajo las estrellas: definir formato, ubicación y qué incluye.
+- Escapada al bosque/cabaña: definir alojamiento, ubicación y qué incluye.
 - Pintura: definir formato y seleccionar/subir imagen representativa.
 - Para cada experiencia: decidir si se mantiene, qué incluye realmente y qué detalles se pueden prometer.
 - Revisar textos para que sean cálidos y personales sin prometer servicios no confirmados.
