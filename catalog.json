@@ -11,6 +11,11 @@
       "archived": false
     },
     {
+      "id": "elena-preview",
+      "file": "experiences/elena-preview.json",
+      "archived": false
+    },
+    {
       "id": "nueva",
       "file": "experiences/nueva.json"
     },
