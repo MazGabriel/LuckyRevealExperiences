@@ -6,6 +6,11 @@
       "archived": false
     },
     {
+      "id": "elena-preview",
+      "file": "experiences/elena-preview.json",
+      "archived": false
+    },
+    {
       "id": "elena-winter",
       "file": "experiences/elena-winter.json",
       "archived": false
