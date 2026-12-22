@@ -27,15 +27,16 @@
   },
   {
     "id": 3,
-    "type": "travel",
-    "title": "Una noche especial",
-    "subtitle": "Hotel sorpresa",
-    "revealTitle": "Tenemos una noche de hotel sorpresa",
-    "revealDescription": "Una noche para salir de la rutina, disfrutar de un lugar especial y dedicarnos tiempo juntos. El hotel y los detalles forman parte de la sorpresa.",
-    "location": "Por descubrir",
+    "type": "relax",
+    "title": "Una noche bajo las estrellas",
+    "subtitle": "Cabaña, fogata y cielo nocturno",
+    "revealTitle": "Nos espera una cabaña para mirar las estrellas",
+    "revealDescription": "Una escapada a una cabaña en un entorno tranquilo, para disfrutar de la noche, compartir una fogata si el lugar lo permite y contemplar el cielo estrellado. Sin apuros: solo nosotros y una noche especial.",
+    "location": "Cabaña en un lugar con poca contaminación lumínica — por elegir",
     "date": "A coordinar",
-    "includes": "Una noche de alojamiento. Hotel, fecha y posibles extras por definir.",
-    "personalMessage": "Esta vez solo tenés que dejarte sorprender."
+    "includes": "Una noche de alojamiento en cabaña. Ubicación, servicios y posibilidad de fogata sujetos al alojamiento elegido.",
+    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas.",
+    "image": "images/elena/star_night.webp"
   },
   {
     "id": 4,
@@ -54,13 +55,13 @@
     "id": 5,
     "type": "relax",
     "title": "Desconexión total",
-    "subtitle": "Una noche en cabaña o glamping",
+    "subtitle": "Un refugio entre árboles",
     "revealTitle": "Nos escapamos a desconectar",
-    "revealDescription": "Una noche en un alojamiento especial, rodeados de tranquilidad. Sin agenda, sin prisas y sin necesidad de hacer nada más que disfrutar juntos.",
-    "location": "Alojamiento por elegir",
+    "revealDescription": "Una escapada a un entorno natural rodeado de bosque, para bajar el ritmo, respirar aire puro y disfrutar de estar juntos sin agenda ni actividades obligatorias.",
+    "location": "Alojamiento o entorno natural por elegir",
     "date": "A coordinar",
-    "includes": "Una noche de alojamiento. Tipo de cabaña, ubicación y servicios por definir.",
-    "personalMessage": "A veces, el mejor plan es no tener ningún plan.",
+    "includes": "Una experiencia de desconexión en la naturaleza. El alojamiento y los detalles concretos quedan por definir.",
+    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento.",
     "image": "images/elena/forest.webp"
   },
   {
