@@ -9,7 +9,8 @@
     "location": "Taller de perfumería — por definir",
     "date": "Un sábado a coordinar",
     "includes": "Experiencia guiada de creación de perfume y fragancia personalizada.",
-    "personalMessage": "Esto empieza a oler bien."
+    "personalMessage": "Esto empieza a oler bien.",
+    "image": "images/elena/perfume.webp"
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
     "location": "Sierra Nevada, Granada",
     "date": "Fin de semana a coordinar",
     "includes": "Escapada de fin de semana. Alojamiento, transporte, forfait y equipo pendientes de concretar.",
-    "personalMessage": "Prepará ropa calentita y ganas de pasarlo bien."
+    "personalMessage": "Prepará ropa calentita y ganas de pasarlo bien.",
+    "image": "images/elena/ski.webp"
   },
   {
     "id": 3,
@@ -33,7 +35,8 @@
     "location": "Cabaña en un lugar con poca contaminación lumínica — por elegir",
     "date": "A coordinar",
     "includes": "Una noche de alojamiento en cabaña. Ubicación, servicios y posibilidad de fogata sujetos al alojamiento elegido.",
-    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas."
+    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas.",
+    "image": "images/elena/star_night.webp"
   },
   {
     "id": 4,
@@ -45,7 +48,8 @@
     "location": "Por definir según proveedor y disponibilidad",
     "date": "A coordinar; sujeto a condiciones meteorológicas",
     "includes": "Experiencia de vuelo en globo para dos. Proveedor, ubicación y condiciones pendientes de confirmar.",
-    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva."
+    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva.",
+    "image": "images/elena/globe.webp"
   },
   {
     "id": 5,
@@ -57,7 +61,8 @@
     "location": "Alojamiento o entorno natural por elegir",
     "date": "A coordinar",
     "includes": "Una experiencia de desconexión en la naturaleza. El alojamiento y los detalles concretos quedan por definir.",
-    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento."
+    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento.",
+    "image": "images/elena/forest.webp"
   },
   {
     "id": 6,
@@ -69,18 +74,7 @@
     "location": "Por definir",
     "date": "A coordinar",
     "includes": "Materiales para pintar, dos cuadros y algo rico para disfrutar durante la actividad. Formato y lugar por definir.",
-    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
-  },
-  {
-    "id": 7,
-    "type": "mystery",
-    "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": "",
-    "location": "",
-    "date": "",
-    "includes": "",
-    "personalMessage": ""
+    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos.",
+    "image": "images/elena/globe.webp"
   }
 ]
