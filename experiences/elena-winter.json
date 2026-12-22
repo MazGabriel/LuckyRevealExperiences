@@ -5,7 +5,11 @@
     "title": "Create your scent",
     "subtitle": "",
     "revealTitle": "Create your scent",
-    "revealDescription": "Vamos a crear tu propio perfume. Una fragancia única, elegida por vos."
+    "revealDescription": "Vamos a crear tu propio perfume. Una fragancia única, elegida por vos.",
+    "location": "Perfumeria",
+    "date": "Un sabado a definir",
+    "includes": "Una hora en la que te instruyen y luego terminas creando tu propia fragancia",
+    "personalMessage": "Esto empieza a oler bien"
   },
   {
     "id": 2,
@@ -13,7 +17,11 @@
     "title": "A special dinner",
     "subtitle": "",
     "revealTitle": "A special dinner for you",
-    "revealDescription": "Una cena especial para disfrutar juntos."
+    "revealDescription": "Una cena especial para disfrutar juntos.",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   },
   {
     "id": 3,
@@ -21,7 +29,11 @@
     "title": "A new adventure",
     "subtitle": "",
     "revealTitle": "A new adventure",
-    "revealDescription": "Una experiencia diferente para descubrir juntos."
+    "revealDescription": "Una experiencia diferente para descubrir juntos.",
+    "location": "Vos",
+    "date": "Siempre",
+    "includes": "Nosotros",
+    "personalMessage": "Linda"
   },
   {
     "id": 4,
@@ -29,7 +41,11 @@
     "title": "A little escape",
     "subtitle": "",
     "revealTitle": "A little escape",
-    "revealDescription": "Una escapada de dos. El destino lo descubriremos juntos."
+    "revealDescription": "Una escapada de dos. El destino lo descubriremos juntos.",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   },
   {
     "id": 5,
@@ -37,7 +53,11 @@
     "title": "Time to relax 1",
     "subtitle": "",
     "revealTitle": "Time to relax 2",
-    "revealDescription": "Un momento para desconectar, relajarnos y disfrutar."
+    "revealDescription": "Un momento para desconectar, relajarnos y disfrutar.",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   },
   {
     "id": 6,
@@ -45,7 +65,11 @@
     "title": "Sorpresota",
     "subtitle": "",
     "revealTitle": "Sorpreson",
-    "revealDescription": "1 Una sorpresa especial que todavía no vamos a revelar.\n"
+    "revealDescription": "1 Una sorpresa especial que todavía no vamos a revelar.\n",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   },
   {
     "id": 7,
@@ -53,6 +77,10 @@
     "title": "Nueva sorpresa",
     "subtitle": "",
     "revealTitle": "¡Sorpresa!",
-    "revealDescription": ""
+    "revealDescription": "",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   }
 ]
