@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "type": "experience",
+    "type": "travel",
     "title": "Una noche bajo las estrellas",
     "subtitle": "Una escapada para desconectar",
     "revealTitle": "Nos vamos a dormir bajo las estrellas",
@@ -13,7 +13,7 @@
   },
   {
     "id": 2,
-    "type": "experience",
+    "type": "perfume",
     "title": "Tu perfume, a tu manera",
     "subtitle": "Una fragancia que sea solo tuya",
     "revealTitle": "Vamos a crear tu propio perfume",
@@ -25,7 +25,7 @@
   },
   {
     "id": 3,
-    "type": "experience",
+    "type": "adventure",
     "title": "Una aventura sorpresa",
     "subtitle": "Dejá un día libre",
     "revealTitle": "Hoy toca hacer algo diferente",
