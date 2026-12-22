@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "type": "experience",
+    "title": "Una noche bajo las estrellas",
+    "subtitle": "Una escapada para desconectar",
+    "revealTitle": "Nos vamos a dormir bajo las estrellas",
+    "revealDescription": "Una noche especial en un alojamiento rodeado de naturaleza. Tiempo para bajar el ritmo, disfrutar y compartir algo distinto.",
+    "location": "Sierra de las Nieves, Málaga",
+    "date": "Fecha a elegir juntos",
+    "includes": "Una noche de alojamiento, desayuno y una pequeña sorpresa al llegar.",
+    "personalMessage": "Prepará una mochila pequeña. Del resto me encargo yo."
+  },
+  {
+    "id": 2,
+    "type": "experience",
+    "title": "Tu perfume, a tu manera",
+    "subtitle": "Una fragancia que sea solo tuya",
+    "revealTitle": "Vamos a crear tu propio perfume",
+    "revealDescription": "Una experiencia para descubrir aromas, probar combinaciones y diseñar una fragancia que tenga tu sello.",
+    "location": "Taller de perfumería, Málaga",
+    "date": "Sábado por la tarde — fecha a coordinar",
+    "includes": "Asesoramiento, selección de esencias y tu perfume personalizado para llevar.",
+    "personalMessage": "Quiero que encuentres ese aroma que cuando lo sientas te haga sonreír."
+  },
+  {
+    "id": 3,
+    "type": "experience",
+    "title": "Una aventura sorpresa",
+    "subtitle": "Dejá un día libre",
+    "revealTitle": "Hoy toca hacer algo diferente",
+    "revealDescription": "Una actividad sorpresa pensada para salir de la rutina y sumar un recuerdo nuevo a nuestra colección.",
+    "location": "El destino se revela pronto",
+    "date": "A coordinar",
+    "includes": "La actividad, el traslado y algo rico para compartir después.",
+    "personalMessage": "No hace falta que organices nada. Solo vení con ganas de pasarla bien."
+  }
+]
