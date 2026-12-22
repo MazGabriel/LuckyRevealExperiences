@@ -2,13 +2,13 @@
   {
     "id": 1,
     "type": "perfume",
-    "title": "Tu propio perfume",
-    "subtitle": "Una fragancia creada por vos",
-    "revealTitle": "Vamos a crear tu propio perfume",
-    "revealDescription": "Vamos a vivir una experiencia de perfumería: descubrir aromas, probar combinaciones y crear una fragancia única que te vas a llevar con vos.",
-    "location": "Taller de perfumería — por definir",
-    "date": "Un sábado a coordinar",
-    "includes": "Experiencia guiada de creación de perfume y fragancia personalizada.",
+    "title": "Crea tu propio perfume",
+    "subtitle": "Una fragancia creada por vosotros",
+    "revealTitle": "Vamos a crear nuestro propio perfume",
+    "revealDescription": "Vamos a vivir juntos un taller de perfumería: descubrir el mundo de las fragancias y crear nuestro propio perfume personalizado.",
+    "location": "MUSA Málaga — Innovation Campus, Calle Álamos 7, Málaga",
+    "date": "Sábado 16 de enero de 2027 · 10:30 h",
+    "includes": "Taller de perfumería para dos personas, con creación de un perfume personalizado.",
     "personalMessage": "Esto empieza a oler bien."
   },
   {
