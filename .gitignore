@@ -1,0 +1,6 @@
+# Local IDE settings
+.idea/
+
+# macOS / Windows metadata
+.DS_Store
+Thumbs.db
