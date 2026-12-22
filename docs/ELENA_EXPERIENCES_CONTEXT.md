@@ -40,6 +40,7 @@ El chat de desarrollo debe leer este archivo y `docs/ELENA_EXPERIENCES.md` antes
 - La rama de assets actual es `content/elena-experience-images`; contiene cinco imágenes WebP y un archivo de notas.
 - PR de assets: https://github.com/MazGabriel/LuckyRevealExperiences/pull/1
 - La rama `content/elena-preview` contiene una versión anterior del JSON y catálogo de preview. No asumir que esa rama incluye los nuevos assets ni que está integrada con la rama de assets.
+- La rama `content/elena-experience-definitions` parte de la rama de assets y contiene las decisiones de contenido documentadas en este archivo.
 - El PR de assets está abierto en draft. Los archivos todavía no están publicados en `main`; no construir URLs de producción asumiendo que ya son accesibles desde raw.githubusercontent.com/main.
 - No modificar `elena-winter` por esta tarea. `elena-preview` es una experiencia de trabajo/demostración independiente.
 
@@ -47,7 +48,7 @@ El chat de desarrollo debe leer este archivo y `docs/ELENA_EXPERIENCES.md` antes
 
 La lista es provisional y no implica que todos los regalos estén comprados o reservados.
 
-1. **Perfume personalizado** — experiencia de perfumería guiada para crear una fragancia propia. La intención es compartir la experiencia; falta confirmar si ambos crearán un perfume o si el regalo es para Elena. Aproximadamente una hora como referencia inicial; sábado a coordinar. Frase: «Esto empieza a oler bien».
+1. **Crear tu propio perfume** — definición de contenido lista. Elena realizará la experiencia; el usuario puede acompañarla si el proveedor lo permite. Lugar previsto: **SUMA** (nombre indicado por el usuario; pendiente de confirmar la respuesta del establecimiento). Fecha: **a definir entre ambos**. Duración orientativa: **aproximadamente una hora**, pendiente de confirmar. Incluye: **taller guiado para crear tu propio perfume**. Título elegido para la tarjeta: **«Crea tu propio perfume»**. No añadir una descripción independiente en la tarjeta, porque repetiría la información de «Incluye». Frase de tono/concepto conservada como alternativa: «Esto empieza a oler bien». Pendiente operativo: respuesta de SUMA, precio, disponibilidad y confirmar si el acompañante puede participar/estar presente.
 2. **Esquí en Sierra Nevada** — escapada de fin de semana para esquiar juntos. Alojamiento, transporte, forfait y equipo pendientes.
 3. **Noche de hotel sorpresa** — una noche especial para salir de la rutina. Hotel, fecha y extras por decidir.
 4. **Vuelo en globo** — experiencia para dos, ubicación/proveedor/fecha pendientes y sujeta a meteorología.
@@ -116,7 +117,7 @@ No cambiar los nombres de campos ni los tipos existentes sin revisar el contrato
 ## 7. Próximas decisiones de producto
 
 Pendientes que debe resolver este chat antes de dar el contenido por final:
-- Perfume: ¿la experiencia es para Elena o vamos los dos y creamos uno cada uno?
+- Perfume: confirmar respuesta, precio y disponibilidad de SUMA; confirmar acompañante y duración exacta. La definición de contenido de la tarjeta está lista.
 - Hotel vs cabaña: definir diferencias reales o quitar una de las dos.
 - Pintura: definir formato y seleccionar/subir imagen representativa.
 - Para cada experiencia: decidir si se mantiene, qué incluye realmente y qué detalles se pueden prometer.
