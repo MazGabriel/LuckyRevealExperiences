@@ -1,8 +1,14 @@
 {
   "experiences": [
     {
+      "id": "demo-visual",
+      "file": "experiences/demo-visual.json",
+      "archived": false
+    },
+    {
       "id": "elena-winter",
-      "file": "experiences/elena-winter.json"
+      "file": "experiences/elena-winter.json",
+      "archived": false
     },
     {
       "id": "nueva",
@@ -15,11 +21,6 @@
     {
       "id": "nueva3",
       "file": "experiences/nueva3.json",
-      "archived": false
-    },
-    {
-      "id": "demo-visual",
-      "file": "experiences/demo-visual.json",
       "archived": false
     }
   ]
