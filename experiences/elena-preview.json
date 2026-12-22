@@ -82,5 +82,17 @@
     "date": "",
     "includes": "",
     "personalMessage": ""
+  },
+  {
+    "id": 8,
+    "type": "mystery",
+    "title": "Nueva sorpresa",
+    "subtitle": "",
+    "revealTitle": "¡Sorpresa!",
+    "revealDescription": "",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   }
 ]
