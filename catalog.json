@@ -16,6 +16,11 @@
       "id": "nueva3",
       "file": "experiences/nueva3.json",
       "archived": false
+    },
+    {
+      "id": "demo-visual",
+      "file": "experiences/demo-visual.json",
+      "archived": false
     }
   ]
 }
