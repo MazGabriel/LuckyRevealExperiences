@@ -70,5 +70,17 @@
     "date": "A coordinar",
     "includes": "Materiales para pintar, dos cuadros y algo rico para disfrutar durante la actividad. Formato y lugar por definir.",
     "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
+  },
+  {
+    "id": 7,
+    "type": "mystery",
+    "title": "Nueva sorpresa",
+    "subtitle": "",
+    "revealTitle": "¡Sorpresa!",
+    "revealDescription": "",
+    "location": "",
+    "date": "",
+    "includes": "",
+    "personalMessage": ""
   }
 ]
