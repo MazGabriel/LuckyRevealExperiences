@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "type": "perfume",
+    "title": "Tu propio perfume",
+    "subtitle": "Una fragancia creada por vos",
+    "revealTitle": "Vamos a crear tu propio perfume",
+    "revealDescription": "Vamos a vivir una experiencia de perfumería: descubrir aromas, probar combinaciones y crear una fragancia única que te vas a llevar con vos.",
+    "location": "Taller de perfumería — por definir",
+    "date": "Un sábado a coordinar",
+    "includes": "Experiencia guiada de creación de perfume y fragancia personalizada.",
+    "personalMessage": "Esto empieza a oler bien."
+  },
+  {
+    "id": 2,
+    "type": "travel",
+    "title": "Un finde en la nieve",
+    "subtitle": "Escapada a Sierra Nevada",
+    "revealTitle": "Nos vamos a esquiar a Sierra Nevada",
+    "revealDescription": "Un fin de semana para cambiar de aire, disfrutar de la nieve y compartir una pequeña aventura en la montaña.",
+    "location": "Sierra Nevada, Granada",
+    "date": "Fin de semana a coordinar",
+    "includes": "Escapada de fin de semana. Alojamiento, transporte, forfait y equipo pendientes de concretar.",
+    "personalMessage": "Prepará ropa calentita y ganas de pasarlo bien."
+  },
+  {
+    "id": 3,
+    "type": "travel",
+    "title": "Una noche especial",
+    "subtitle": "Hotel sorpresa",
+    "revealTitle": "Tenemos una noche de hotel sorpresa",
+    "revealDescription": "Una noche para salir de la rutina, disfrutar de un lugar especial y dedicarnos tiempo juntos. El hotel y los detalles forman parte de la sorpresa.",
+    "location": "Por descubrir",
+    "date": "A coordinar",
+    "includes": "Una noche de alojamiento. Hotel, fecha y posibles extras por definir.",
+    "personalMessage": "Esta vez solo tenés que dejarte sorprender."
+  },
+  {
+    "id": 4,
+    "type": "adventure",
+    "title": "Por encima de las nubes",
+    "subtitle": "Un vuelo en globo",
+    "revealTitle": "¡Nos vamos a volar en globo!",
+    "revealDescription": "Una experiencia diferente para contemplar el paisaje desde el aire y compartir juntos un recuerdo que no se vive todos los días.",
+    "location": "Por definir según proveedor y disponibilidad",
+    "date": "A coordinar; sujeto a condiciones meteorológicas",
+    "includes": "Experiencia de vuelo en globo para dos. Proveedor, ubicación y condiciones pendientes de confirmar.",
+    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva."
+  },
+  {
+    "id": 5,
+    "type": "relax",
+    "title": "Desconexión total",
+    "subtitle": "Una noche en cabaña o glamping",
+    "revealTitle": "Nos escapamos a desconectar",
+    "revealDescription": "Una noche en un alojamiento especial, rodeados de tranquilidad. Sin agenda, sin prisas y sin necesidad de hacer nada más que disfrutar juntos.",
+    "location": "Alojamiento por elegir",
+    "date": "A coordinar",
+    "includes": "Una noche de alojamiento. Tipo de cabaña, ubicación y servicios por definir.",
+    "personalMessage": "A veces, el mejor plan es no tener ningún plan."
+  },
+  {
+    "id": 6,
+    "type": "relax",
+    "title": "Pintura y algo rico",
+    "subtitle": "Un plan creativo para compartir",
+    "revealTitle": "¡Vamos a pintar nuestros propios cuadros!",
+    "revealDescription": "Vamos a preparar o buscar una experiencia para pintar nuestros propios cuadros mientras disfrutamos de algo rico. Un rato para crear, divertirnos y llevarnos un recuerdo hecho por nosotros.",
+    "location": "Por definir",
+    "date": "A coordinar",
+    "includes": "Materiales para pintar, dos cuadros y algo rico para disfrutar durante la actividad. Formato y lugar por definir.",
+    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
+  }
+]
