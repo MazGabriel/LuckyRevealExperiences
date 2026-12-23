@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "type": "perfume",
+    "title": "Crea tu propio perfume",
+    "revealDescription": "Una experiencia para descubrir el mundo de las fragancias, probar combinaciones y crear un perfume personalizado para llevarnos a casa.",
+    "location": "MUSA Málaga · Calle Álamos 7, Málaga",
+    "date": "Sábado 16 de enero de 2027 · 10:30 h",
+    "includes": "Taller guiado para crear vuestro propio perfume.",
+    "image": "images/nosotros/perfume.webp"
+  },
+  {
+    "id": 2,
+    "type": "travel",
+    "title": "Fin de semana de esquí",
+    "revealDescription": "Una escapada para cambiar de aire, esquiar y disfrutar juntos de la montaña y la nieve.",
+    "location": "Sierra Nevada, Granada",
+    "date": "A definir entre nosotros",
+    "includes": "Escapada para esquiar y disfrutar de la nieve.",
+    "image": "images/nosotros/ski.webp"
+  },
+  {
+    "id": 3,
+    "type": "relax",
+    "title": "Noche bajo las estrellas",
+    "revealDescription": "Una experiencia nocturna para alejarnos un rato del ruido y contemplar el cielo estrellado.",
+    "location": "Por definir",
+    "date": "A coordinar",
+    "includes": "Experiencia nocturna centrada en disfrutar del cielo estrellado.",
+    "image": "images/nosotros/star_night.webp"
+  },
+  {
+    "id": 4,
+    "type": "relax",
+    "title": "Escapada al bosque",
+    "revealDescription": "Una escapada para bajar el ritmo, respirar aire puro y disfrutar de estar juntos sin agenda ni actividades obligatorias.",
+    "location": "Alojamiento o entorno natural por elegir",
+    "date": "A coordinar",
+    "includes": "Una experiencia de desconexión en la naturaleza.",
+    "image": "images/nosotros/forest.webp"
+  },
+  {
+    "id": 5,
+    "type": "adventure",
+    "title": "Vuelo en globo",
+    "revealDescription": "Una experiencia diferente para contemplar el paisaje desde el aire y compartir juntos un recuerdo que no se vive todos los días.",
+    "location": "Antequera o Ronda",
+    "date": "A coordinar",
+    "includes": "Experiencia de vuelo en globo para dos.",
+    "image": "images/nosotros/globe.webp"
+  },
+  {
+    "id": 6,
+    "type": "relax",
+    "title": "Pintura y algo rico",
+    "revealDescription": "Un rato para pintar nuestros propios cuadros mientras disfrutamos de algo rico.",
+    "location": "Por definir",
+    "date": "A coordinar",
+    "includes": "Una actividad para dos con materiales para pintar y algo rico para disfrutar.",
+    "image": "images/nosotros/paint.webp"
+  }
+]
