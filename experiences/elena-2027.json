@@ -9,7 +9,8 @@
     "location": "MUSA Málaga · Innovation Campus, Calle Álamos 7, Málaga",
     "date": "Sábado 16 de enero de 2027 · 10:30 h",
     "includes": "Taller guiado para crear vuestro propio perfume. Precio especial para dos: 120 € en total (80 € por persona y 50 % de descuento para el segundo participante).",
-    "personalMessage": "Esto empieza a oler bien."
+    "personalMessage": "Esto empieza a oler bien.",
+    "image": "images/nosotros/perfume.webp"
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
     "location": "Sierra Nevada, Granada",
     "date": "A definir entre nosotros",
     "includes": "Escapada para esquiar y disfrutar de la nieve. Duración, alojamiento, transporte y detalles de esquí por concretar.",
-    "personalMessage": "Prepará ropa calentita y ganas de aventura."
+    "personalMessage": "Prepará ropa calentita y ganas de aventura.",
+    "image": "images/nosotros/ski.webp"
   },
   {
     "id": 3,
@@ -33,7 +35,8 @@
     "location": "Por definir",
     "date": "A coordinar",
     "includes": "Experiencia nocturna centrada en disfrutar del cielo estrellado. Formato, ubicación y posibles actividades por definir.",
-    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas."
+    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas.",
+    "image": "images/nosotros/star_night.webp"
   },
   {
     "id": 4,
@@ -45,7 +48,8 @@
     "location": "Alojamiento o entorno natural por elegir",
     "date": "A coordinar",
     "includes": "Una experiencia de desconexión en la naturaleza. Alojamiento, ubicación y detalles por definir.",
-    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento."
+    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento.",
+    "image": "images/nosotros/forest.webp"
   },
   {
     "id": 5,
@@ -57,7 +61,8 @@
     "location": "Por definir según proveedor y disponibilidad",
     "date": "A coordinar; sujeto a condiciones meteorológicas",
     "includes": "Experiencia de vuelo en globo para dos. Proveedor, ubicación y condiciones pendientes de confirmar.",
-    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva."
+    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva.",
+    "image": "images/nosotros/globe.webp"
   },
   {
     "id": 6,
@@ -69,6 +74,7 @@
     "location": "Por definir",
     "date": "A coordinar",
     "includes": "Una actividad para dos con materiales para pintar y algo rico para disfrutar. Formato y lugar por definir.",
-    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
+    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos.",
+    "image": "images/nosotros/paint.webp"
   }
 ]
