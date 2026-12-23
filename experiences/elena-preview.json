@@ -3,101 +3,71 @@
     "id": 1,
     "type": "perfume",
     "title": "Tu propio perfume",
-    "subtitle": "Una fragancia creada por vos",
-    "revealTitle": "Vamos a crear tu propio perfume",
     "revealDescription": "Vamos a vivir una experiencia de perfumería: descubrir aromas, probar combinaciones y crear una fragancia única que te vas a llevar con vos.",
     "location": "Taller de perfumería — por definir",
     "date": "Un sábado a coordinar",
     "includes": "Experiencia guiada de creación de perfume y fragancia personalizada.",
-    "personalMessage": "Esto empieza a oler bien.",
     "image": "images/nosotros/perfume.webp"
   },
   {
     "id": 2,
     "type": "travel",
     "title": "Un finde en la nieve",
-    "subtitle": "Escapada a Sierra Nevada",
-    "revealTitle": "Nos vamos a esquiar a Sierra Nevada",
     "revealDescription": "Un fin de semana para cambiar de aire, disfrutar de la nieve y compartir una pequeña aventura en la montaña.",
     "location": "Sierra Nevada, Granada",
     "date": "Fin de semana a coordinar",
     "includes": "Escapada de fin de semana. Alojamiento, transporte, forfait y equipo pendientes de concretar.",
-    "personalMessage": "Prepará ropa calentita y ganas de pasarlo bien.",
     "image": "images/nosotros/ski.webp"
   },
   {
     "id": 3,
     "type": "relax",
     "title": "Una noche bajo las estrellas",
-    "subtitle": "Cabaña, fogata y cielo nocturno",
-    "revealTitle": "Nos espera una cabaña para mirar las estrellas",
-    "revealDescription": "Una escapada a una cabaña en un entorno tranquilo, para disfrutar de la noche, compartir una fogata si el lugar lo permite y contemplar el cielo estrellado. Sin apuros: solo nosotros y una noche especial.",
+    "revealDescription": "Una escapada a una cabaña tranquila para disfrutar de la noche, compartir una fogata si el lugar lo permite y contemplar el cielo estrellado. Sin apuros, solo nosotros.",
     "location": "Cabaña en un lugar con poca contaminación lumínica — por elegir",
     "date": "A coordinar",
     "includes": "Una noche de alojamiento en cabaña. Ubicación, servicios y posibilidad de fogata sujetos al alojamiento elegido.",
-    "personalMessage": "Una noche para levantar la mirada y perdernos un rato entre las estrellas.",
     "image": "images/nosotros/star_night.webp"
   },
   {
     "id": 4,
     "type": "adventure",
     "title": "Por encima de las nubes",
-    "subtitle": "Un vuelo en globo",
-    "revealTitle": "¡Nos vamos a volar en globo!",
     "revealDescription": "Una experiencia diferente para contemplar el paisaje desde el aire y compartir juntos un recuerdo que no se vive todos los días.",
     "location": "Por definir según proveedor y disponibilidad",
     "date": "A coordinar; sujeto a condiciones meteorológicas",
     "includes": "Experiencia de vuelo en globo para dos. Proveedor, ubicación y condiciones pendientes de confirmar.",
-    "personalMessage": "Esta vez vamos a ver todo desde otra perspectiva.",
     "image": "images/nosotros/globe.webp"
   },
   {
     "id": 5,
     "type": "relax",
     "title": "Desconexión total",
-    "subtitle": "Un refugio entre árboles",
-    "revealTitle": "Nos escapamos a desconectar",
     "revealDescription": "Una escapada a un entorno natural rodeado de bosque, para bajar el ritmo, respirar aire puro y disfrutar de estar juntos sin agenda ni actividades obligatorias.",
     "location": "Alojamiento o entorno natural por elegir",
     "date": "A coordinar",
     "includes": "Una experiencia de desconexión en la naturaleza. El alojamiento y los detalles concretos quedan por definir.",
-    "personalMessage": "A veces, el mejor plan es apagar el ruido y disfrutar del momento.",
     "image": "images/nosotros/forest.webp"
   },
   {
     "id": 6,
     "type": "relax",
     "title": "Pintura y algo rico",
-    "subtitle": "Un plan creativo para compartir",
-    "revealTitle": "¡Vamos a pintar nuestros propios cuadros!",
-    "revealDescription": "Vamos a preparar o buscar una experiencia para pintar nuestros propios cuadros mientras disfrutamos de algo rico. Un rato para crear, divertirnos y llevarnos un recuerdo hecho por nosotros.",
+    "revealDescription": "Una experiencia para pintar nuestros propios cuadros mientras disfrutamos de algo rico. Un rato para crear, divertirnos y llevarnos un recuerdo hecho por nosotros.",
     "location": "Por definir",
     "date": "A coordinar",
-    "includes": "Materiales para pintar, dos cuadros y algo rico para disfrutar durante la actividad. Formato y lugar por definir.",
-    "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
+    "includes": "Materiales para pintar, dos cuadros y algo rico para disfrutar durante la actividad. Formato y lugar por definir."
   },
   {
     "id": 9,
     "type": "mystery",
     "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": "",
-    "location": "",
-    "date": "",
-    "includes": "",
-    "personalMessage": ""
+    "revealDescription": ""
   },
   {
     "id": 10,
     "type": "mystery",
     "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": "",
-    "location": "",
-    "date": "",
-    "includes": "",
-    "personalMessage": ""
+    "revealDescription": ""
   }
 ]
