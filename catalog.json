@@ -28,7 +28,7 @@
     {
       "id": "elena-preview",
       "file": "experiences/elena-preview.json",
-      "archived": false
+      "archived": true
     },
     {
       "id": "elena-winter",
