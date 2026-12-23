@@ -72,30 +72,6 @@
     "personalMessage": "No hace falta ser artistas. Lo importante es pasarla bien juntos."
   },
   {
-    "id": 7,
-    "type": "mystery",
-    "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": "",
-    "location": "",
-    "date": "",
-    "includes": "",
-    "personalMessage": ""
-  },
-  {
-    "id": 8,
-    "type": "mystery",
-    "title": "Nueva sorpresa",
-    "subtitle": "",
-    "revealTitle": "¡Sorpresa!",
-    "revealDescription": "",
-    "location": "",
-    "date": "",
-    "includes": "",
-    "personalMessage": ""
-  },
-  {
     "id": 9,
     "type": "mystery",
     "title": "Nueva sorpresa",
