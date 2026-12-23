@@ -46,7 +46,7 @@
     {
       "id": "nueva3",
       "file": "experiences/nueva3.json",
-      "archived": false
+      "archived": true
     }
   ]
 }
