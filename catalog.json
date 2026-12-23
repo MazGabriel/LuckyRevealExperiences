@@ -6,6 +6,11 @@
       "archived": false
     },
     {
+      "id": "elena-2027",
+      "file": "experiences/elena-2027.json",
+      "archived": false
+    },
+    {
       "id": "elena-preview",
       "file": "experiences/elena-preview.json",
       "archived": false
@@ -26,11 +31,6 @@
     {
       "id": "nueva3",
       "file": "experiences/nueva3.json",
-      "archived": false
-    },
-    {
-      "id": "elena-2027",
-      "file": "experiences/elena-2027.json",
       "archived": false
     }
   ]
