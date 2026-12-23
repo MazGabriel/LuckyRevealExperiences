@@ -11,16 +11,6 @@
       "archived": false
     },
     {
-      "id": "elena2",
-      "file": "experiences/elena2.json",
-      "archived": false
-    },
-    {
-      "id": "elena3",
-      "file": "experiences/elena3.json",
-      "archived": false
-    },
-    {
       "id": "elena-2027",
       "file": "experiences/elena-2027.json",
       "archived": false
@@ -33,6 +23,16 @@
     {
       "id": "elena-winter",
       "file": "experiences/elena-winter.json",
+      "archived": false
+    },
+    {
+      "id": "elena2",
+      "file": "experiences/elena2.json",
+      "archived": false
+    },
+    {
+      "id": "elena3",
+      "file": "experiences/elena3.json",
       "archived": false
     },
     {
